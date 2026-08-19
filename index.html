@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>امیرعلی رحیمیان | دانشجوی مهندسی کامپیوتر</title>
-  <meta name="description" content="وب‌سایت شخصی امیرعلی رحیمیان، دانشجوی مهندسی کامپیوتر دانشگاه آزاد شهرکرد.">
-  <meta name="keywords" content="امیرعلی رحیمیان، مهندسی کامپیوتر، دانشگاه آزاد شهرکرد، برنامه‌نویسی، رزومه">
+  <title>امیرعلی رحیمیان | دانشجوی مهندسی کامپیوتر و هوش مصنوعی</title>
+  <meta name="description" content="وب‌سایت شخصی امیرعلی رحیمیان؛ دانشجوی مهندسی کامپیوتر، علاقه‌مند به هوش مصنوعی، پردازش تصویر و توسعه نرم‌افزار.">
+  <meta name="keywords" content="امیرعلی رحیمیان، هوش مصنوعی، پردازش تصویر، پایتون، سی پلاس پلاس، مهندسی کامپیوتر">
   <meta property="og:title" content="امیرعلی رحیمیان | وب‌سایت شخصی">
-  <meta property="og:description" content="دانشجوی مهندسی کامپیوتر، علاقه‌مند به یادگیری و ساختن.">
+  <meta property="og:description" content="پروژه‌ها، مهارت‌ها، افتخارات و مسیر یادگیری من در مهندسی کامپیوتر و هوش مصنوعی.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/amirali/profile.jpg">
+
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -17,18 +19,24 @@
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/css/main.css" rel="stylesheet">
 </head>
+
 <body class="index-page fa-portfolio">
   <header id="header" class="header dark-background d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list" aria-label="باز کردن منو"></i>
-    <div class="profile-placeholder" aria-label="محل تصویر پروفایل"><span>ا ر</span></div>
-    <a href="#hero" class="logo d-flex align-items-center justify-content-center"><h1 class="sitename">امیرعلی رحیمیان</h1></a>
-    <p class="sidebar-role">دانشجوی مهندسی کامپیوتر</p>
+    <div class="profile-img">
+      <img src="assets/img/amirali/profile.jpg" alt="تصویر امیرعلی رحیمیان" class="img-fluid rounded-circle">
+    </div>
+    <a href="#hero" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">امیرعلی رحیمیان</h1>
+    </a>
+    <p class="sidebar-role">کامپیوتر • هوش مصنوعی • پردازش تصویر</p>
     <div class="social-links text-center">
-      <a href="https://github.com/amir-ali-hiva" class="github" target="_blank" rel="noopener noreferrer" aria-label="گیت‌هاب"><i class="bi bi-github"></i></a>
-      <span class="social-placeholder" title="پس از افزودن ایمیل فعال می‌شود"><i class="bi bi-envelope"></i></span>
-      <span class="social-placeholder" title="پس از افزودن لینکدین فعال می‌شود"><i class="bi bi-linkedin"></i></span>
+      <a href="mailto:Amiralirahimian3@gmail.com" class="email" aria-label="ایمیل امیرعلی"><i class="bi bi-envelope"></i></a>
+      <a href="https://t.me/Amir_ali_rahimian" class="telegram" target="_blank" rel="noopener noreferrer" aria-label="تلگرام امیرعلی"><i class="bi bi-telegram"></i></a>
+      <a href="https://github.com/amir-ali-hiva" class="github" target="_blank" rel="noopener noreferrer" aria-label="گیت‌هاب امیرعلی"><i class="bi bi-github"></i></a>
     </div>
     <nav id="navmenu" class="navmenu">
       <ul>
@@ -37,6 +45,8 @@
         <li><a href="#skills"><i class="bi bi-code-slash navicon"></i><span>مهارت‌ها</span></a></li>
         <li><a href="#resume"><i class="bi bi-mortarboard navicon"></i><span>تحصیلات</span></a></li>
         <li><a href="#projects"><i class="bi bi-kanban navicon"></i><span>پروژه‌ها</span></a></li>
+        <li><a href="#achievements"><i class="bi bi-award navicon"></i><span>افتخارات</span></a></li>
+        <li><a href="#gallery"><i class="bi bi-images navicon"></i><span>گالری</span></a></li>
         <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>ارتباط</span></a></li>
       </ul>
     </nav>
@@ -46,44 +56,42 @@
     <section id="hero" class="hero section dark-background personal-hero">
       <div class="hero-overlay" aria-hidden="true"></div>
       <div class="container" data-aos="fade-up">
-        <span class="eyebrow">سلام، من</span>
+        <span class="eyebrow">درود</span>
         <h2>امیرعلی رحیمیان هستم</h2>
-        <p><span class="typed" data-typed-items="دانشجوی مهندسی کامپیوتر, علاقه‌مند به برنامه‌نویسی, آمادهٔ یادگیری و ساختن">دانشجوی مهندسی کامپیوتر</span></p>
-        <p class="hero-subtitle">۲۰ ساله، اهل ایران و دانشجوی دانشگاه آزاد اسلامی شهرکرد.</p>
+        <p><span class="typed" data-typed-items="دانشجوی مهندسی کامپیوتر, علاقه‌مند به هوش مصنوعی, در مسیر پردازش تصویر, توسعه‌دهندهٔ مشتاق نرم‌افزار">دانشجوی مهندسی کامپیوتر</span></p>
+        <p class="hero-subtitle">۲۰ ساله، ساکن شهرکرد و مشتاق ساختن ایده‌های واقعی.</p>
         <div class="hero-actions">
-          <a href="#about" class="primary-action">بیشتر درباره من <i class="bi bi-arrow-down-left"></i></a>
+          <a href="#projects" class="primary-action">دیدن پروژه‌ها <i class="bi bi-arrow-down-left"></i></a>
           <a href="#contact" class="secondary-action">ارتباط با من</a>
         </div>
       </div>
-      <a class="hero-scroll-cue" href="#about" aria-label="رفتن به بخش بعد"><span>بیشتر ببینید</span><i class="bi bi-arrow-down"></i></a>
+      <a class="hero-scroll-cue" href="#about" aria-label="رفتن به بخش بعد"><span>داستان من</span><i class="bi bi-arrow-down"></i></a>
     </section>
 
     <section id="about" class="about section">
       <div class="container section-title" data-aos="fade-up">
         <span class="section-kicker">درباره من</span>
-        <h2>مسیر من از اینجا شروع می‌شود</h2>
-        <p>من امیرعلی رحیمیان، ۲۰ ساله و اهل ایران هستم. در رشتهٔ مهندسی کامپیوتر در دانشگاه آزاد اسلامی شهرکرد تحصیل می‌کنم. این وب‌سایت فضایی برای معرفی مسیر یادگیری، مهارت‌ها و پروژه‌های من است و همراه با پیشرفت من کامل‌تر خواهد شد.</p>
+        <h2>کنجکاو، پرتلاش و همیشه در حال یادگیری</h2>
       </div>
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
         <div class="row gy-4 align-items-stretch">
-          <div class="col-lg-4">
-            <div class="portrait-card">
-              <div class="portrait-monogram">AR</div>
-              <p>تصویر پروفایل شما</p>
-              <small>عکس را با مسیر <code>assets/img/profile-amirali.jpg</code> اضافه کنید.</small>
-            </div>
+          <div class="col-lg-5" data-aos="fade-left">
+            <figure class="about-photo">
+              <img src="assets/img/amirali/about.jpg" alt="امیرعلی رحیمیان" loading="lazy">
+              <figcaption><span>شهرکرد، ایران</span><strong>۲۰ ساله</strong></figcaption>
+            </figure>
           </div>
-          <div class="col-lg-8">
-            <div class="about-card">
-              <h3>دانشجوی مهندسی کامپیوتر</h3>
-              <p class="lead-text">در حال ساختن پایه‌های فنی و پیدا کردن حوزهٔ تخصصی مورد علاقه‌ام در دنیای کامپیوتر هستم.</p>
-              <div class="row info-grid">
-                <div class="col-md-6"><span>نام و نام خانوادگی</span><strong>امیرعلی رحیمیان</strong></div>
-                <div class="col-md-6"><span>سن</span><strong>۲۰ سال</strong></div>
-                <div class="col-md-6"><span>محل زندگی</span><strong>ایران</strong></div>
-                <div class="col-md-6"><span>رشته</span><strong>مهندسی کامپیوتر</strong></div>
-                <div class="col-md-6"><span>دانشگاه</span><strong>دانشگاه آزاد اسلامی شهرکرد</strong></div>
-                <div class="col-md-6"><span>گرایش / حوزهٔ مورد علاقه</span><strong class="needs-info">نیاز به تکمیل</strong></div>
+          <div class="col-lg-7" data-aos="fade-up">
+            <div class="about-card about-story">
+              <p>سلام، اسم من امیرعلی است. در شهرکرد زندگی می‌کنم و در رشتهٔ مهندسی کامپیوتر درس می‌خوانم. علاقه‌ام به این مسیر از برادر بزرگ‌ترم شروع شد که در حوزهٔ هوش مصنوعی تحصیل می‌کرد؛ آشنایی با مسیر او باعث شد من هم بخواهم این رشته را جدی‌تر ادامه بدهم.</p>
+              <p>تا امروز برنامه‌های دانشگاهی متعددی با زبان‌هایی مانند پایتون، ++C و JavaScript نوشته‌ام و روی پروژه‌های مرتبط با داده و پایگاه داده کار کرده‌ام. هدفم از ساخت این وب‌سایت، داشتن یک پلتفرم آنلاین برای معرفی خودم، نمایش روند پیشرفتم و ارائهٔ پروژه‌هایم است.</p>
+              <p>سلامت بخش مهمی از زندگی من است؛ تلاش می‌کنم هفته‌ای پنج جلسه به باشگاه بروم، تغذیهٔ سالم داشته باشم و شنا را هم از سال‌های کودکی دنبال کرده‌ام. در زمان آزاد برنامه‌نویسی می‌کنم، با ابزارهای هوش مصنوعی تجربه می‌سازم، سایت را بهتر می‌کنم و گاهی سریال‌ها و فیلم‌های روز را می‌بینم.</p>
+              <p>داستان‌نویسی و شعر گفتن را دوست دارم و در یک مسابقهٔ شعر نیز مقام کسب کرده‌ام. این روزها یادگیری زبان انگلیسی هم بخشی ثابت از برنامهٔ من شده، چون هرچه بیشتر پیش می‌روم ارتباط عمیق آن را با دنیای کامپیوتر بهتر می‌بینم.</p>
+              <div class="about-highlights">
+                <span><i class="bi bi-cpu"></i> هوش مصنوعی و پردازش تصویر</span>
+                <span><i class="bi bi-heart-pulse"></i> ورزش، شنا و سبک زندگی سالم</span>
+                <span><i class="bi bi-book"></i> داستان‌نویسی و شعر</span>
+                <span><i class="bi bi-translate"></i> یادگیری زبان انگلیسی</span>
               </div>
             </div>
           </div>
@@ -94,64 +102,192 @@
     <section id="skills" class="skills section light-background">
       <div class="container section-title" data-aos="fade-up">
         <span class="section-kicker">مهارت‌ها</span>
-        <h2>چیزهایی که یاد می‌گیرم</h2>
-        <p>هنوز دربارهٔ زبان‌ها و ابزارهایی که با آن‌ها کار می‌کنی اطلاعاتی ندارم. نمونه‌های زیر را با مهارت‌های واقعی خودت جایگزین کن.</p>
+        <h2>ابزارهایی که با آن‌ها می‌سازم</h2>
+        <p>مهارت‌های من حاصل تمرین‌های دانشگاهی، دوره‌های تخصصی و ساخت پروژه‌های واقعی است.</p>
       </div>
       <div class="container"><div class="row g-4">
-        <div class="col-md-6 col-lg-4" data-aos="fade-up"><article class="skill-card"><i class="bi bi-braces"></i><h3>زبان برنامه‌نویسی</h3><p>مثال: Python، C++، JavaScript</p><span>نیاز به تکمیل</span></article></div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100"><article class="skill-card"><i class="bi bi-window"></i><h3>توسعهٔ وب</h3><p>مثال: HTML، CSS، React</p><span>نیاز به تکمیل</span></article></div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200"><article class="skill-card"><i class="bi bi-tools"></i><h3>ابزارها</h3><p>مثال: Git، Linux، VS Code</p><span>نیاز به تکمیل</span></article></div>
+        <div class="col-md-6 col-xl-3" data-aos="fade-up">
+          <article class="skill-card"><span class="skill-index">01</span><i class="bi bi-braces"></i><h3>++C</h3><p>برنامه‌نویسی تا سطح شی‌گرایی، طراحی منطق برنامه و ساخت برنامه‌های کنسولی.</p><div class="skill-level">شی‌گرایی و حل مسئله</div></article>
+        </div>
+        <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="80">
+          <article class="skill-card"><span class="skill-index">02</span><i class="bi bi-filetype-py"></i><h3>Python</h3><p>ساخت برنامه‌های گرافیکی متصل به پایگاه داده و پیاده‌سازی پروژه‌های آموزشی هوش مصنوعی.</p><div class="skill-level">GUI، پایگاه داده و AI</div></article>
+        </div>
+        <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="160">
+          <article class="skill-card"><span class="skill-index">03</span><i class="bi bi-window"></i><h3>توسعهٔ وب</h3><p>طراحی و توسعهٔ وب‌سایت و بهبود مستمر تجربهٔ کاربری در پروژه‌های شخصی.</p><div class="skill-level">HTML، CSS و JavaScript</div></article>
+        </div>
+        <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="240">
+          <article class="skill-card"><span class="skill-index">04</span><i class="bi bi-database"></i><h3>Navicat Premium</h3><p>مدیریت پایگاه داده با Navicat و اتصال داده‌ها به برنامه‌های نوشته‌شده با پایتون.</p><div class="skill-level">Database Integration</div></article>
+        </div>
       </div></div>
     </section>
 
     <section id="resume" class="resume section">
-      <div class="container section-title" data-aos="fade-up"><span class="section-kicker">تحصیلات</span><h2>مسیر آموزشی</h2></div>
-      <div class="container">
-        <div class="timeline-card" data-aos="fade-up">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="section-kicker">تحصیلات</span>
+        <h2>مسیر آموزشی من</h2>
+        <p>از پایه‌های مهندسی کامپیوتر تا تمرکز تخصصی روی هوش مصنوعی و پردازش تصویر.</p>
+      </div>
+      <div class="container education-timeline">
+        <article class="timeline-card" data-aos="fade-up">
           <span class="timeline-dot"></span>
           <div class="timeline-content">
-            <span class="timeline-date">سال شروع — اکنون</span>
-            <h3>کارشناسی مهندسی کامپیوتر</h3>
+            <span class="timeline-date">۱۴۰۱ — اکنون</span>
+            <h3>مهندسی کامپیوتر</h3>
             <h4>دانشگاه آزاد اسلامی شهرکرد</h4>
-            <p>دانشجوی مهندسی کامپیوتر؛ تاریخ شروع تحصیل، گرایش، معدل و درس‌های شاخص هنوز وارد نشده‌اند.</p>
-            <span class="needs-info">تاریخ شروع و جزئیات تحصیلی را تکمیل کنید</span>
+            <p>شروع تحصیل در مهندسی کامپیوتر و شکل‌دادن پایه‌های برنامه‌نویسی. نمره‌های درس‌های برنامه‌نویسی دانشگاهی من عموماً بالاتر از ۱۷ بوده‌اند و در بسیاری از آن‌ها از بالاترین نمره‌های کلاس را کسب کرده‌ام.</p>
           </div>
-        </div>
+        </article>
+        <article class="timeline-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">۱۴۰۴ — اکنون</span>
+            <h3>هوش مصنوعی با تمرکز بر پردازش تصویر</h3>
+            <h4>مسیر تخصصی و پروژه‌محور</h4>
+            <p>ادامهٔ مسیر یادگیری در حوزهٔ هوش مصنوعی و پردازش تصویر با ساخت برنامه‌های آزمایشی، تمرین مدل‌ها و توسعهٔ پروژهٔ Alex_ph.</p>
+          </div>
+        </article>
       </div>
     </section>
 
     <section id="projects" class="projects section light-background">
       <div class="container section-title" data-aos="fade-up">
-        <span class="section-kicker">پروژه‌ها</span><h2>نمونه‌کارهای من</h2>
-        <p>پروژه‌ها بهترین بخش رزومهٔ یک دانشجوی کامپیوتر هستند. هر کارت را با یکی از تمرین‌ها یا پروژه‌های واقعی خودت جایگزین کن.</p>
+        <span class="section-kicker">پروژه‌ها</span>
+        <h2>از اولین تمرین تا هوش مصنوعی</h2>
+        <p>این پروژه‌ها مسیر رشد من را نشان می‌دهند؛ از یک برنامهٔ خلاقانهٔ کنسولی تا معماری سه‌لایه و تمرین‌های پردازش تصویر.</p>
       </div>
       <div class="container"><div class="row g-4">
-        <div class="col-md-6 col-lg-4" data-aos="fade-up"><article class="project-card"><span class="project-number">01</span><h3>عنوان پروژهٔ اول</h3><p>در دو یا سه جمله بگو پروژه چه مشکلی را حل می‌کند و سهم تو در ساخت آن چه بوده است.</p><div class="project-tags"><span>فناوری ۱</span><span>فناوری ۲</span></div><span class="needs-info">لینک گیت‌هاب / دمو</span></article></div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100"><article class="project-card"><span class="project-number">02</span><h3>عنوان پروژهٔ دوم</h3><p>نتیجهٔ مهم یا اصلی‌ترین چیزی را که از این پروژه یاد گرفتی بنویس.</p><div class="project-tags"><span>فناوری ۱</span><span>فناوری ۲</span></div><span class="needs-info">تصویر و توضیحات پروژه</span></article></div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200"><article class="project-card"><span class="project-number">03</span><h3>پروژهٔ بعدی</h3><p>این جایگاه برای پروژه‌ای است که در آینده به مجموعهٔ نمونه‌کارهایت اضافه می‌کنی.</p><div class="project-tags"><span>به‌زودی</span></div><span class="needs-info">نیاز به تکمیل</span></article></div>
+        <div class="col-lg-4" data-aos="fade-up">
+          <article class="project-card featured-project">
+            <div class="project-top"><span class="project-number">01</span><i class="bi bi-car-front"></i></div>
+            <span class="project-label">اولین پروژهٔ تمرینی</span>
+            <h3>سامانهٔ ثبت‌نام ایران‌خودرو</h3>
+            <p>یک برنامهٔ کنسولی خلاقانه با ++C برای ثبت‌نام کاربران جهت خرید خودرو. شاید نسخهٔ نخست کاملاً بهینه نباشد، اما نقطهٔ شروع مهمی در مسیر برنامه‌نویسی من است.</p>
+            <div class="project-tags"><span>++C</span><span>Console App</span><span>Problem Solving</span></div>
+            <a class="project-action" href="https://github.com/amir-ali-hiva/IranKhodro" target="_blank" rel="noopener noreferrer">مشاهده در GitHub <i class="bi bi-box-arrow-up-left"></i></a>
+          </article>
+        </div>
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <article class="project-card featured-project">
+            <div class="project-top"><span class="project-number">02</span><i class="bi bi-people"></i></div>
+            <span class="project-label">پروژهٔ گرافیکی و پایگاه داده</span>
+            <h3>سامانهٔ مدیریت آموزشی سه‌پنله</h3>
+            <p>پروژهٔ پوشهٔ <bdi>The_end</bdi> با معماری سه‌لایه، رابط گرافیکی و پایگاه داده. سامانه دارای سه پنل مستقل برای دانشجو، معلم و مدیر است و ساختار کد بهینه‌تری نسبت به پروژهٔ قبلی دارد.</p>
+            <div class="project-tags"><span>Python</span><span>Three-tier</span><span>Database</span><span>GUI</span></div>
+            <a class="project-action" href="https://github.com/amir-ali-hiva/python-1-class-practice-/tree/main/The_end" target="_blank" rel="noopener noreferrer">مشاهده پوشهٔ پروژه <i class="bi bi-box-arrow-up-left"></i></a>
+          </article>
+        </div>
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <article class="project-card featured-project">
+            <div class="project-top"><span class="project-number">03</span><i class="bi bi-eye"></i></div>
+            <span class="project-label">تمرین‌های هوش مصنوعی</span>
+            <h3>AI Learning Projects</h3>
+            <p>مجموعه‌ای از برنامه‌های آزمایشی برای یادگیری هوش مصنوعی و یادگیری ماشین. پوشهٔ <bdi>Alex_ph</bdi> هنوز یک محصول نهایی نیست، اما در آزمایش‌های انجام‌شده دقت بالایی نشان داده است.</p>
+            <div class="project-tags"><span>Python</span><span>AI</span><span>Machine Learning</span><span>Image Processing</span></div>
+            <a class="project-action" href="https://github.com/amir-ali-hiva/AI_learning_projects/tree/main/Alex_ph" target="_blank" rel="noopener noreferrer">مشاهده Alex_ph <i class="bi bi-box-arrow-up-left"></i></a>
+          </article>
+        </div>
       </div></div>
+    </section>
+
+    <section id="achievements" class="achievements section">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="section-kicker">گواهی‌ها و افتخارات</span>
+        <h2>یادگیری فقط به کلاس محدود نیست</h2>
+      </div>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7" data-aos="fade-up">
+            <article class="achievement-card poetry-card">
+              <a href="assets/img/amirali/poetry-award.jpg" class="glightbox achievement-media" data-gallery="certificates" data-title="رتبهٔ سوم شعر در چهل‌ویکمین جشنوارهٔ امید فردا">
+                <img src="assets/img/amirali/poetry-award.jpg" alt="تقدیرنامه رتبه سوم شعر امیرعلی رحیمیان" loading="lazy">
+              </a>
+              <div class="achievement-copy">
+                <span class="achievement-badge"><i class="bi bi-trophy"></i> رتبهٔ سوم</span>
+                <h3>چهل‌ویکمین جشنوارهٔ فرهنگی و هنری «امید فردا»</h3>
+                <p>کسب رتبهٔ سوم در رشتهٔ هنرهای ادبی، بخش شعر، در سال تحصیلی ۱۴۰۳–۱۴۰۴؛ افتخاری که علاقهٔ من به داستان‌نویسی و شعر را جدی‌تر کرد.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <article class="achievement-card certificate-card">
+              <a href="assets/img/amirali/mehregan-grades.png" class="glightbox achievement-media" data-gallery="certificates" data-title="نمرات دوره‌های پایتون و هوش مصنوعی مؤسسه مهرگان">
+                <img src="assets/img/amirali/mehregan-grades.png" alt="نمرات دوره پایتون و هوش مصنوعی مؤسسه مهرگان" loading="lazy">
+              </a>
+              <div class="achievement-copy">
+                <span class="achievement-badge"><i class="bi bi-patch-check"></i> مؤسسهٔ مهرگان</span>
+                <h3>پایتون و هوش مصنوعی</h3>
+                <ul class="grade-list"><li><span>برنامه‌نویسی پایتون</span><strong>۹۵</strong></li><li><span>هوش مصنوعی پایه</span><strong>۹۰</strong></li></ul>
+                <a class="document-link" href="assets/docs/python-certificate-mehregan.pdf" target="_blank">مشاهدهٔ گواهی پایتون <i class="bi bi-file-earmark-pdf"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card" data-aos="fade-up">
+            <div class="event-collage two-images">
+              <a href="assets/img/amirali/ai-event-1.jpg" class="glightbox" data-gallery="ai-event"><img src="assets/img/amirali/ai-event-1.jpg" alt="حضور امیرعلی در مسابقه هوش مصنوعی راهی‌شو" loading="lazy"></a>
+              <a href="assets/img/amirali/ai-event-2.jpg" class="glightbox" data-gallery="ai-event"><img src="assets/img/amirali/ai-event-2.jpg" alt="یادبود مسابقه هوش مصنوعی راهی‌شو" loading="lazy"></a>
+            </div>
+            <div class="event-copy"><span>تجربهٔ حضوری</span><h3>مسابقهٔ هوش مصنوعی «راهی‌شو»</h3><p>حضور در یک فضای رقابتی و یادگیری در کنار علاقه‌مندان حوزهٔ هوش مصنوعی.</p></div>
+          </article>
+          <article class="event-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="event-collage three-images">
+              <a href="assets/img/amirali/relay-1.jpg" class="glightbox" data-gallery="relay"><img src="assets/img/amirali/relay-1.jpg" alt="شرکت‌کنندگان مسابقه برنامه‌نویسی رله" loading="lazy"></a>
+              <a href="assets/img/amirali/relay-2.jpg" class="glightbox" data-gallery="relay"><img src="assets/img/amirali/relay-2.jpg" alt="امیرعلی در حال شرکت در مسابقه برنامه‌نویسی رله" loading="lazy"></a>
+              <a href="assets/img/amirali/relay-3.jpg" class="glightbox" data-gallery="relay"><img src="assets/img/amirali/relay-3.jpg" alt="عکس یادگاری مسابقه برنامه‌نویسی رله" loading="lazy"></a>
+            </div>
+            <div class="event-copy"><span>رقابت تیمی</span><h3>مسابقهٔ برنامه‌نویسی رله</h3><p>تجربهٔ حل مسئله در فضای مسابقه، تعامل با دیگر برنامه‌نویسان و آشنایی با برگزارکنندگان رویداد.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="section-kicker">گالری</span>
+        <h2>قاب‌هایی از مسیر من</h2>
+        <p>چند تصویر از زندگی شخصی، رویدادهای آموزشی و تجربه‌هایی که بخشی از داستان من هستند.</p>
+      </div>
+      <div class="container">
+        <div class="photo-grid" data-aos="fade-up">
+          <a href="assets/img/amirali/about.jpg" class="glightbox photo-tall" data-gallery="personal" data-title="امیرعلی رحیمیان"><img src="assets/img/amirali/about.jpg" alt="پرتره امیرعلی رحیمیان" loading="lazy"><span>نگاه شخصی</span></a>
+          <a href="assets/img/amirali/personal-1.jpg" class="glightbox" data-gallery="personal"><img src="assets/img/amirali/personal-1.jpg" alt="تصویر شخصی امیرعلی" loading="lazy"></a>
+          <a href="assets/img/amirali/personal-2.jpg" class="glightbox photo-wide" data-gallery="personal"><img src="assets/img/amirali/personal-2.jpg" alt="تصویر امیرعلی در فضای شهری" loading="lazy"></a>
+          <a href="assets/img/amirali/personal-3.jpg" class="glightbox" data-gallery="personal"><img src="assets/img/amirali/personal-3.jpg" alt="تصویر شخصی امیرعلی در طبیعت" loading="lazy"></a>
+          <a href="assets/img/amirali/personal-4.jpg" class="glightbox" data-gallery="personal"><img src="assets/img/amirali/personal-4.jpg" alt="پرتره هنری امیرعلی" loading="lazy"></a>
+        </div>
+      </div>
     </section>
 
     <section id="contact" class="contact section">
       <div class="container section-title" data-aos="fade-up">
-        <span class="section-kicker">ارتباط</span><h2>بیایید در تماس باشیم</h2>
-        <p>برای فعال‌شدن راه‌های ارتباطی، ایمیل و شبکه‌های اجتماعی خودت را در فایل <code>index.html</code> وارد کن.</p>
+        <span class="section-kicker">ارتباط</span>
+        <h2>برای یک پروژهٔ کوچک یا گفت‌وگوی فنی</h2>
+        <p>اگر ایده‌ای دارید، دربارهٔ پروژه‌ها سؤال دارید یا می‌خواهید با هم چیزی بسازیم، خوشحال می‌شوم پیام شما را بخوانم.</p>
       </div>
       <div class="container"><div class="row g-4">
-        <div class="col-md-4" data-aos="fade-up"><div class="contact-card"><i class="bi bi-envelope"></i><span>ایمیل</span><strong class="needs-info">your-email@example.com</strong></div></div>
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100"><a class="contact-card contact-link" href="https://github.com/amir-ali-hiva" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i><span>GitHub</span><strong>amir-ali-hiva</strong></a></div>
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200"><div class="contact-card"><i class="bi bi-linkedin"></i><span>LinkedIn</span><strong class="needs-info">لینک پروفایل</strong></div></div>
+        <div class="col-md-4" data-aos="fade-up">
+          <a class="contact-card contact-link" href="mailto:Amiralirahimian3@gmail.com"><i class="bi bi-envelope"></i><span>ایمیل</span><strong dir="ltr">Amiralirahimian3@gmail.com</strong><small>ارسال ایمیل</small></a>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <a class="contact-card contact-link telegram-card" href="https://t.me/Amir_ali_rahimian" target="_blank" rel="noopener noreferrer"><i class="bi bi-telegram"></i><span>Telegram</span><strong dir="ltr">@Amir_ali_rahimian</strong><small>ارسال پیام</small></a>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <a class="contact-card contact-link" href="https://github.com/amir-ali-hiva" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i><span>GitHub</span><strong dir="ltr">amir-ali-hiva</strong><small>مشاهدهٔ کدها</small></a>
+        </div>
       </div></div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container"><p>ساخته‌شده برای <strong>امیرعلی رحیمیان</strong></p><span>© <span id="current-year"></span> تمامی حقوق محفوظ است.</span></div></footer>
+  <footer class="site-footer"><div class="container"><span>© <span id="current-year"></span> امیرعلی رحیمیان — تمامی حقوق محفوظ است.</span></div></footer>
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="بازگشت به بالا"><i class="bi bi-arrow-up-short"></i></a>
   <div id="preloader"></div>
+
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/js/main.js"></script>
-  <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

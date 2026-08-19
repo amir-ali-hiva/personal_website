@@ -1,0 +1,7 @@
+# Local source uploads are copied into assets with web-safe names.
+photos/
+assets/img/profile-amirali.jpg
+
+# Temporary browser previews and profiles used during visual QA.
+preview-*.png
+.chrome-mobile-test*/
