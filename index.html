@@ -46,6 +46,7 @@
         <li><a href="#resume"><i class="bi bi-mortarboard navicon"></i><span>تحصیلات</span></a></li>
         <li><a href="#projects"><i class="bi bi-kanban navicon"></i><span>پروژه‌ها</span></a></li>
         <li><a href="#achievements"><i class="bi bi-award navicon"></i><span>افتخارات</span></a></li>
+        <li><a href="#game"><i class="bi bi-controller navicon"></i><span>بازی</span></a></li>
         <li><a href="#gallery"><i class="bi bi-images navicon"></i><span>گالری</span></a></li>
         <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>ارتباط</span></a></li>
       </ul>
@@ -239,6 +240,79 @@
             </div>
             <div class="event-copy"><span>رقابت تیمی</span><h3>مسابقهٔ برنامه‌نویسی امدادی</h3><p>تجربهٔ حل مسئله در فضای مسابقه، تعامل با دیگر برنامه‌نویسان و آشنایی با برگزارکنندگان رویداد.</p></div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="game" class="rps-game section dark-background">
+      <div class="container section-title" data-aos="fade-up">
+        <span class="section-kicker">یک استراحت کوتاه</span>
+        <h2>سنگ، کاغذ، قیچی</h2>
+        <p>یکی را انتخاب کن و شانست را مقابل رایانه امتحان کن. اولین انتخاب، بازی را شروع می‌کند.</p>
+      </div>
+
+      <div class="container">
+        <div class="rps-shell" data-aos="fade-up" data-aos-delay="100">
+          <div class="rps-scoreboard" aria-label="جدول امتیاز بازی">
+            <div class="rps-score rps-score-player">
+              <span>بردهای تو</span>
+              <strong id="rps-player-score">۰</strong>
+            </div>
+            <div class="rps-round">
+              <span>دور</span>
+              <strong id="rps-round">۰</strong>
+            </div>
+            <div class="rps-score rps-score-computer">
+              <span>بردهای رایانه</span>
+              <strong id="rps-computer-score">۰</strong>
+            </div>
+          </div>
+
+          <div class="rps-arena" aria-label="نتیجه انتخاب‌ها">
+            <div class="rps-contender">
+              <span class="rps-contender-label">انتخاب تو</span>
+              <div id="rps-player-choice" class="rps-choice-display" aria-label="هنوز انتخاب نشده است">؟</div>
+              <strong id="rps-player-label">منتظر انتخاب</strong>
+            </div>
+
+            <div class="rps-result" aria-live="polite" aria-atomic="true">
+              <span class="rps-vs">VS</span>
+              <strong id="rps-message">حرکتت را انتخاب کن</strong>
+              <small id="rps-detail">سنگ، قیچی را می‌شکند؛ کاغذ، سنگ را می‌پوشاند.</small>
+            </div>
+
+            <div class="rps-contender">
+              <span class="rps-contender-label">انتخاب رایانه</span>
+              <div id="rps-computer-choice" class="rps-choice-display" aria-label="هنوز انتخاب نشده است">؟</div>
+              <strong id="rps-computer-label">در انتظار تو</strong>
+            </div>
+          </div>
+
+          <div class="rps-controls">
+            <p>انتخاب کن:</p>
+            <div class="rps-options" role="group" aria-label="انتخاب حرکت">
+              <button class="rps-option" type="button" data-choice="rock" aria-label="انتخاب سنگ">
+                <span aria-hidden="true">✊</span>
+                <strong>سنگ</strong>
+                <small>قیچی را می‌برد</small>
+              </button>
+              <button class="rps-option" type="button" data-choice="paper" aria-label="انتخاب کاغذ">
+                <span aria-hidden="true">✋</span>
+                <strong>کاغذ</strong>
+                <small>سنگ را می‌برد</small>
+              </button>
+              <button class="rps-option" type="button" data-choice="scissors" aria-label="انتخاب قیچی">
+                <span aria-hidden="true">✌️</span>
+                <strong>قیچی</strong>
+                <small>کاغذ را می‌برد</small>
+              </button>
+            </div>
+          </div>
+
+          <div class="rps-footer">
+            <span><i class="bi bi-info-circle"></i> نتیجه هر دور کاملاً تصادفی است.</span>
+            <button id="rps-reset" type="button"><i class="bi bi-arrow-counterclockwise"></i> شروع دوباره</button>
+          </div>
         </div>
       </div>
     </section>

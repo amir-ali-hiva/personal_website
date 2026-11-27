@@ -90,6 +90,136 @@
   window.addEventListener("load", updateActiveNavigation);
   document.addEventListener("scroll", updateActiveNavigation, { passive: true });
 
+  const rpsGame = document.querySelector("#game");
+  if (rpsGame) {
+    const choices = {
+      rock: { label: "سنگ", icon: "✊", beats: "scissors" },
+      paper: { label: "کاغذ", icon: "✋", beats: "rock" },
+      scissors: { label: "قیچی", icon: "✌️", beats: "paper" }
+    };
+    const choiceKeys = Object.keys(choices);
+    const optionButtons = [...rpsGame.querySelectorAll(".rps-option")];
+    const playerChoice = rpsGame.querySelector("#rps-player-choice");
+    const computerChoice = rpsGame.querySelector("#rps-computer-choice");
+    const playerLabel = rpsGame.querySelector("#rps-player-label");
+    const computerLabel = rpsGame.querySelector("#rps-computer-label");
+    const message = rpsGame.querySelector("#rps-message");
+    const detail = rpsGame.querySelector("#rps-detail");
+    const playerScoreElement = rpsGame.querySelector("#rps-player-score");
+    const computerScoreElement = rpsGame.querySelector("#rps-computer-score");
+    const roundElement = rpsGame.querySelector("#rps-round");
+    const resetButton = rpsGame.querySelector("#rps-reset");
+    const numberFormatter = new Intl.NumberFormat("fa-IR");
+    let scores = { player: 0, computer: 0, round: 0 };
+    let revealTimer;
+    let isPlaying = false;
+
+    const updateScores = () => {
+      playerScoreElement.textContent = numberFormatter.format(scores.player);
+      computerScoreElement.textContent = numberFormatter.format(scores.computer);
+      roundElement.textContent = numberFormatter.format(scores.round);
+    };
+
+    const setOptionsDisabled = (disabled) => {
+      optionButtons.forEach((button) => {
+        button.disabled = disabled;
+      });
+    };
+
+    const announceResult = (playerKey, computerKey) => {
+      const player = choices[playerKey];
+      const computer = choices[computerKey];
+      scores.round += 1;
+      message.classList.remove("is-win", "is-loss", "is-draw");
+
+      if (playerKey === computerKey) {
+        message.textContent = "مساوی شد!";
+        message.classList.add("is-draw");
+        detail.textContent = `هر دو ${player.label} را انتخاب کردید.`;
+      } else if (player.beats === computerKey) {
+        scores.player += 1;
+        message.textContent = "این دور را بردی!";
+        message.classList.add("is-win");
+        detail.textContent = `${player.label}، ${computer.label} را شکست می‌دهد.`;
+      } else {
+        scores.computer += 1;
+        message.textContent = "این دور برای رایانه بود";
+        message.classList.add("is-loss");
+        detail.textContent = `${computer.label}، ${player.label} را شکست می‌دهد.`;
+      }
+
+      updateScores();
+    };
+
+    const playRound = (playerKey) => {
+      if (isPlaying || !choices[playerKey]) return;
+      isPlaying = true;
+      setOptionsDisabled(true);
+
+      optionButtons.forEach((button) => {
+        const isSelected = button.dataset.choice === playerKey;
+        button.classList.toggle("is-selected", isSelected);
+        button.setAttribute("aria-pressed", String(isSelected));
+      });
+
+      const player = choices[playerKey];
+      playerChoice.textContent = player.icon;
+      playerChoice.setAttribute("aria-label", `انتخاب تو: ${player.label}`);
+      playerChoice.classList.add("is-revealed");
+      playerLabel.textContent = player.label;
+
+      computerChoice.textContent = "…";
+      computerChoice.setAttribute("aria-label", "رایانه در حال انتخاب است");
+      computerChoice.classList.remove("is-revealed");
+      computerChoice.classList.add("is-thinking");
+      computerLabel.textContent = "در حال انتخاب…";
+      message.textContent = "رایانه فکر می‌کند…";
+      message.classList.remove("is-win", "is-loss", "is-draw");
+      detail.textContent = "";
+
+      revealTimer = window.setTimeout(() => {
+        const computerKey = choiceKeys[Math.floor(Math.random() * choiceKeys.length)];
+        const computer = choices[computerKey];
+        computerChoice.textContent = computer.icon;
+        computerChoice.setAttribute("aria-label", `انتخاب رایانه: ${computer.label}`);
+        computerChoice.classList.remove("is-thinking");
+        computerChoice.classList.add("is-revealed");
+        computerLabel.textContent = computer.label;
+        announceResult(playerKey, computerKey);
+        setOptionsDisabled(false);
+        isPlaying = false;
+      }, 550);
+    };
+
+    optionButtons.forEach((button) => {
+      button.setAttribute("aria-pressed", "false");
+      button.addEventListener("click", () => playRound(button.dataset.choice));
+    });
+
+    resetButton?.addEventListener("click", () => {
+      window.clearTimeout(revealTimer);
+      scores = { player: 0, computer: 0, round: 0 };
+      isPlaying = false;
+      setOptionsDisabled(false);
+      optionButtons.forEach((button) => {
+        button.classList.remove("is-selected");
+        button.setAttribute("aria-pressed", "false");
+      });
+      playerChoice.textContent = "؟";
+      computerChoice.textContent = "؟";
+      playerChoice.classList.remove("is-revealed", "is-thinking");
+      computerChoice.classList.remove("is-revealed", "is-thinking");
+      playerChoice.setAttribute("aria-label", "هنوز انتخاب نشده است");
+      computerChoice.setAttribute("aria-label", "هنوز انتخاب نشده است");
+      playerLabel.textContent = "منتظر انتخاب";
+      computerLabel.textContent = "در انتظار تو";
+      message.textContent = "حرکتت را انتخاب کن";
+      message.classList.remove("is-win", "is-loss", "is-draw");
+      detail.textContent = "سنگ، قیچی را می‌شکند؛ کاغذ، سنگ را می‌پوشاند.";
+      updateScores();
+    });
+  }
+
   const year = document.querySelector("#current-year");
   if (year) year.textContent = new Date().getFullYear();
 })();
